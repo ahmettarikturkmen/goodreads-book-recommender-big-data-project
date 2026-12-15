@@ -46,8 +46,8 @@ The repository already contains the trained model in [`app_data/`](app_data) (3 
 Requirements: Python 3.10 or 3.11.
 
 ```bash
-git clone <this repository URL>
-cd goodreads-book-recommender
+git clone https://github.com/ahmettarikturkmen/goodreads-book-recommender-big-data-project.git
+cd goodreads-book-recommender-big-data-project
 python -m venv venv
 # Windows:      venv\Scripts\activate
 # macOS/Linux:  source venv/bin/activate

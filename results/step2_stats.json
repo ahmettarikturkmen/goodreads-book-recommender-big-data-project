@@ -1,0 +1,49 @@
+{
+  "lazy_define_seconds": 0.134,
+  "n_interactions": 228648342,
+  "count_seconds": 1.8,
+  "n_users": 876145,
+  "n_books": 2360650,
+  "n_read": 112131203,
+  "n_rated": 104551549,
+  "n_reviewed": 16219149,
+  "global_stats_seconds": 23.3,
+  "rdd_rating_hist_2pct": {
+    "1": 40716,
+    "2": 123975,
+    "3": 465352,
+    "4": 750428,
+    "5": 709131
+  },
+  "rdd_seconds": 28.0,
+  "rating_hist": {
+    "1": 2050529,
+    "2": 6189946,
+    "3": 23307457,
+    "4": 37497451,
+    "5": 35506166
+  },
+  "df_hist_seconds": 1.3,
+  "n_books_with_rating": 2325541,
+  "n_users_with_rating": 816371,
+  "books_with_metadata": 9996,
+  "min_ratings_of_kept_book": 94,
+  "share_of_ratings_on_kept_books": 0.4746,
+  "filtered_ratings": 48958105,
+  "filtered_users": 624212,
+  "train_ratings": 48714439,
+  "filter_seconds": 144.3,
+  "minhash_seconds": 35.7,
+  "lsh_seconds": 9.7,
+  "candidate_pairs": 356788,
+  "all_possible_pairs": 49955010,
+  "config": {
+    "N_BOOKS": 25000,
+    "MIN_USER_RATINGS": 10,
+    "NUM_HASHES": 100,
+    "BANDS": 50,
+    "ROWS": 2,
+    "TEST_USERS": "user_id % 200 == 7"
+  },
+  "total_spark_seconds": 330.0
+}

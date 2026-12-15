@@ -1,0 +1,6 @@
+{
+  "csv_rows": 228648342,
+  "csv_size_gb": 4.32,
+  "parquet_size_gb": 0.96,
+  "convert_seconds": 56.0
+}

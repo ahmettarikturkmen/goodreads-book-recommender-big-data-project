@@ -1,0 +1,19 @@
+{
+  "read_seconds": 19.5,
+  "ratings_used": 48958105,
+  "n_items": 9996,
+  "n_users": 624212,
+  "train_ratings": 48714439,
+  "test_ratings": 243666,
+  "exact_sim_seconds": 214.0,
+  "candidate_pairs": 356788,
+  "all_pairs": 49955010,
+  "share_of_pairs_checked": 0.0071,
+  "lsh_recall_top10": 0.526,
+  "eval_users": 3114,
+  "hit_rate_at_10": {
+    "Item-Item CF + LSH": 0.2241,
+    "Item-Item CF (exact)": 0.2312,
+    "Most popular": 0.0883
+  }
+}
